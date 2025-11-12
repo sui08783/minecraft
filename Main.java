@@ -71,7 +71,7 @@ public final class Main extends JavaPlugin implements Listener {
     count++;
 
 
-//変更
+
   }
 
 //  @EventHandler
