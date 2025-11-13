@@ -71,7 +71,7 @@ public final class Main extends JavaPlugin implements Listener {
     count++;
 
 //github設定練習中1
-
+//ブランチを切って更新してみた
   }
 
 //  @EventHandler
